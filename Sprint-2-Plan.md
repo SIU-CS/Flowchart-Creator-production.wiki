@@ -1,3 +1,5 @@
+See [sprint 2 milestone](https://github.com/SIU-CS/Flowchart-Creator-production/issues?q=is%3Aopen+is%3Aissue+milestone%3ASprint-2) for specifics
+
 # Front End
 
 - Editor Displays Changes Immediately
