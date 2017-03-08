@@ -10,11 +10,12 @@ See [sprint 2 milestone](https://github.com/SIU-CS/Flowchart-Creator-production/
 - Edit steps in an existing flowchart (#7 - 14 days)
 
 
-# Back End (~10 days)
+# Back End (~13 days)
 
 - Publish Charts via Public URL (#31 - 3 days)
 - Flowcharts can be Shared Across Accounts (#30 - 3 days)
 - When a user deletes their account, all associated data is also removed (#24 - 2 days)
 - User Input Validation (#19 - 1 day)
 - Delete existing flowcharts (#6 - 1 day)
+- Export to XML/JSON formats (#10 - 3 days)
 
