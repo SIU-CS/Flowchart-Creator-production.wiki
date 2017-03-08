@@ -18,4 +18,5 @@ See [sprint 2 milestone](https://github.com/SIU-CS/Flowchart-Creator-production/
 - User Input Validation (#19 - 1 day)
 - Delete existing flowcharts (#6 - 1 day)
 - Export to XML/JSON formats (#10 - 3 days)
+  - Note, XML parser to and from back-end is already finished ([Pull Request #52](https://github.com/SIU-CS/Flowchart-Creator-production/pull/52))
 
